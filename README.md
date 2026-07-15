@@ -1,16 +1,22 @@
-# React + Vite
+<h1>React Concepts Used</h1>
+<ul>
+  <li>Functional Components</li>
+  <li>React Hooks (useState, useContext)</li>
+  <li>Context API</li>
+  <li>createContext()</li>
+  <li>Context Provider</li>
+  <li>Global State Management</li>
+  <li>State Sharing Across Components</li>
+  <li>Props (children)</li>
+  <li>Event Handling</li>
+  <li>Conditional Rendering</li>
+  <li>Component-Based Architecture</li>
+  <li>Theme Switching</li>
+  <li>Reusable Components</li>
+  <li>Vite</li>
+</ul>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+<img width="1918" height="557" alt="Screenshot 2026-07-16 045033" src="https://github.com/user-attachments/assets/f1c7d3b3-c8f0-4bf1-957b-cfe57683d912" />
+<img width="1918" height="576" alt="Screenshot 2026-07-16 045042" src="https://github.com/user-attachments/assets/054b63f7-d866-44e7-83f7-9714ee4528b1" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
